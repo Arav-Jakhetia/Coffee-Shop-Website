@@ -41,7 +41,3 @@ An internet connection is required for these external resources to load correctl
 - Testimonials
 - Gallery
 - Contact
-
-## Browser Support
-
-The website works in modern browsers including Chrome, Edge, Firefox, and Safari.
