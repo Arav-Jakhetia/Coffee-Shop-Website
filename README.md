@@ -1,39 +1,33 @@
-# Coffee Website
+# Brew & Bean — Coffee Shop Website
 
-A professional, responsive coffee shop website built with HTML, CSS, and JavaScript. The project presents a polished landing page for a cafe or coffee brand, including a hero section, about section, menu showcase, testimonials carousel, gallery, contact details, and a contact form.
+A modern, responsive coffee shop website built with **HTML, CSS, and JavaScript**. The site showcases a café-style brand experience with product highlights, customer testimonials, an image gallery, and contact information.
 
-## Features
+## Highlights
 
-- Responsive coffee shop landing page
-- Fixed navigation header with mobile menu support
-- Hero section with call-to-action buttons
+- Responsive layout for desktop, tablet, and mobile screens
+- Fixed navigation with mobile menu support
+- Hero section with prominent calls to action
 - About section with social media links
-- Menu section for beverages, desserts, combos, and quick bites
-- Testimonials slider powered by Swiper.js
-- Image gallery for cafe and product visuals
-- Contact information and message form
-- Footer with social links and policy links
+- Menu showcase for beverages, desserts, combos, and quick bites
+- Interactive testimonials carousel powered by Swiper.js
+- Café and product image gallery
+- Contact section with business details and message form
+- Footer with social and policy links
 
-## Technologies Used
+## Built With
 
-- HTML
-- CSS
+- HTML5
+- CSS3
 - JavaScript
-- Font Awesome
-- Swiper.js
+- [Swiper.js](https://swiperjs.com/)
+- [Font Awesome](https://fontawesome.com/)
 - Google Fonts
 
-## External Libraries
+## External Resources
 
-This project uses CDN links for:
+Font Awesome, Swiper.js, and Google Fonts are loaded through CDN resources. An internet connection is required for these assets to load.
 
-- Font Awesome icons
-- Swiper.js carousel
-- Google Fonts
-
-An internet connection is required for these external resources to load correctly.
-
-## Sections Included
+## Website Sections
 
 - Home
 - About
@@ -41,3 +35,7 @@ An internet connection is required for these external resources to load correctl
 - Testimonials
 - Gallery
 - Contact
+
+## Purpose
+
+This project explores responsive front-end development and the creation of a polished digital presence for a coffee shop or café.
